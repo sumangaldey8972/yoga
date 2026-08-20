@@ -1,31 +1,32 @@
 /**
- * PRĀNA SANCTUARY & WELLNESS - INTERACTIVE LOGIC
- * High-performance, accessible vanilla JavaScript
+ * PRĀNA SANCTUARY & WELLNESS - JAVASCRIPT LOGIC
+ * Ultra-premium, accessible, performant interactions
  */
 
 document.addEventListener('DOMContentLoaded', () => {
   initStickyHeader();
   initMobileNavigation();
   initScrollAnimations();
+  initPracticeListInteractive();
+  initTestimonialSlider();
   initBookingModal();
   initClassFilters();
+  initScheduleDayTabs();
   initEventFilters();
-  initScheduleTabs();
-  initFaqAccordion();
   initContactForm();
   initNewsletterForm();
-  initCookieBanner();
+  initSmoothScroll();
 });
 
 /* ==========================================================================
-   1. STICKY HEADER & NAVBAR
+   1. STICKY FROSTED HEADER
    ========================================================================== */
 function initStickyHeader() {
   const header = document.querySelector('.site-header');
   if (!header) return;
 
   const handleScroll = () => {
-    if (window.scrollY > 40) {
+    if (window.scrollY > 50) {
       header.classList.add('scrolled');
     } else {
       header.classList.remove('scrolled');
@@ -37,7 +38,7 @@ function initStickyHeader() {
 }
 
 /* ==========================================================================
-   2. MOBILE DRAWER NAVIGATION
+   2. MOBILE NAVIGATION DRAWER
    ========================================================================== */
 function initMobileNavigation() {
   const toggleBtn = document.querySelector('.mobile-toggle');
@@ -85,7 +86,7 @@ function initMobileNavigation() {
 }
 
 /* ==========================================================================
-   3. SCROLL REVEAL ANIMATIONS (INTERSECTION OBSERVER)
+   3. SCROLL REVEAL (INTERSECTION OBSERVER)
    ========================================================================== */
 function initScrollAnimations() {
   const animatedElements = document.querySelectorAll('.fade-up');
@@ -101,29 +102,142 @@ function initScrollAnimations() {
       });
     }, {
       root: null,
-      threshold: 0.12,
+      threshold: 0.1,
       rootMargin: '0px 0px -40px 0px'
     });
 
     animatedElements.forEach(el => observer.observe(el));
   } else {
-    // Fallback for older browsers
     animatedElements.forEach(el => el.classList.add('in-view'));
   }
 }
 
 /* ==========================================================================
-   4. UNIVERSAL BOOKING MODAL
+   4. INTERACTIVE PRACTICE SHOWCASE (HOMEPAGE)
+   ========================================================================== */
+function initPracticeListInteractive() {
+  const practiceItems = document.querySelectorAll('.practice-item');
+  const previewImg = document.getElementById('practicePreviewImg');
+  const previewTitle = document.getElementById('practicePreviewTitle');
+  const previewDesc = document.getElementById('practicePreviewDesc');
+
+  if (!practiceItems.length || !previewImg) return;
+
+  practiceItems.forEach(item => {
+    const activate = () => {
+      practiceItems.forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+
+      const imgSrc = item.getAttribute('data-img');
+      const title = item.getAttribute('data-title');
+      const desc = item.getAttribute('data-desc');
+
+      if (imgSrc && previewImg) {
+        previewImg.style.opacity = '0.3';
+        previewImg.style.transform = 'scale(1.05)';
+        setTimeout(() => {
+          previewImg.src = imgSrc;
+          previewImg.style.opacity = '1';
+          previewImg.style.transform = 'scale(1.0)';
+        }, 150);
+      }
+
+      if (previewTitle && title) previewTitle.textContent = title;
+      if (previewDesc && desc) previewDesc.textContent = desc;
+    };
+
+    item.addEventListener('mouseenter', activate);
+    item.addEventListener('click', activate);
+  });
+}
+
+/* ==========================================================================
+   5. SINGLE-FOCUS TESTIMONIAL CAROUSEL
+   ========================================================================== */
+function initTestimonialSlider() {
+  const slides = document.querySelectorAll('.testimonial-slide');
+  const dots = document.querySelectorAll('.testimonial-dot');
+  if (!slides.length) return;
+
+  let currentIndex = 0;
+  let timer = null;
+
+  const showSlide = (index) => {
+    slides.forEach((slide, idx) => {
+      if (idx === index) {
+        slide.classList.add('active');
+      } else {
+        slide.classList.remove('active');
+      }
+    });
+
+    dots.forEach((dot, idx) => {
+      if (idx === index) {
+        dot.classList.add('active');
+      } else {
+        dot.classList.remove('active');
+      }
+    });
+
+    currentIndex = index;
+  };
+
+  const nextSlide = () => {
+    const next = (currentIndex + 1) % slides.length;
+    showSlide(next);
+  };
+
+  const startAutoPlay = () => {
+    timer = setInterval(nextSlide, 7000);
+  };
+
+  const stopAutoPlay = () => {
+    if (timer) clearInterval(timer);
+  };
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      stopAutoPlay();
+      showSlide(idx);
+      startAutoPlay();
+    });
+  });
+
+  const container = document.querySelector('.testimonial-container');
+  if (container) {
+    container.addEventListener('mouseenter', stopAutoPlay);
+    container.addEventListener('mouseleave', startAutoPlay);
+  }
+
+  startAutoPlay();
+}
+
+/* ==========================================================================
+   6. UNIVERSAL BOOKING MODAL
    ========================================================================== */
 function initBookingModal() {
   const modalBackdrop = document.querySelector('.modal-backdrop');
   const closeBtn = document.querySelector('.modal-close-btn');
   const bookingForm = document.getElementById('bookingForm');
   const serviceSelect = document.getElementById('bookingService');
+  const modalBody = document.getElementById('modalBody');
+  const successState = document.getElementById('modalSuccessState');
+  const successMsg = document.getElementById('successServiceName');
 
   if (!modalBackdrop) return;
 
-  // Open modal triggers
+  const openModal = () => {
+    modalBackdrop.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    if (modalBody) modalBody.style.display = 'block';
+    if (successState) successState.classList.remove('active');
+  };
+
+  const closeModal = () => {
+    modalBackdrop.classList.remove('active');
+    document.body.style.overflow = '';
+  };
+
   document.addEventListener('click', (e) => {
     const trigger = e.target.closest('.open-booking-modal, [data-book-class], [data-book-event]');
     if (!trigger) return;
@@ -150,24 +264,10 @@ function initBookingModal() {
     openModal();
   });
 
-  const openModal = () => {
-    modalBackdrop.classList.add('active');
-    document.body.style.overflow = 'hidden';
-  };
-
-  const closeModal = () => {
-    modalBackdrop.classList.remove('active');
-    document.body.style.overflow = '';
-  };
-
-  if (closeBtn) {
-    closeBtn.addEventListener('click', closeModal);
-  }
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
 
   modalBackdrop.addEventListener('click', (e) => {
-    if (e.target === modalBackdrop) {
-      closeModal();
-    }
+    if (e.target === modalBackdrop) closeModal();
   });
 
   document.addEventListener('keydown', (e) => {
@@ -176,48 +276,40 @@ function initBookingModal() {
     }
   });
 
-  // Handle Booking Form Submit
   if (bookingForm) {
     bookingForm.addEventListener('submit', (e) => {
       e.preventDefault();
-
-      const name = document.getElementById('bookingName')?.value.trim();
-      const email = document.getElementById('bookingEmail')?.value.trim();
-      const service = serviceSelect ? serviceSelect.options[serviceSelect.selectedIndex]?.text : 'Class';
-      const date = document.getElementById('bookingDate')?.value;
-
-      if (!name || !email) {
-        showToast('Please fill in your name and email address.', 'error');
-        return;
-      }
-
-      // Simulate instantaneous graceful booking
+      
       const submitBtn = bookingForm.querySelector('button[type="submit"]');
-      const originalText = submitBtn ? submitBtn.innerHTML : 'Confirm Reservation';
       if (submitBtn) {
-        submitBtn.innerHTML = 'Securing Your Mat...';
         submitBtn.disabled = true;
+        submitBtn.textContent = 'Securing Mat...';
       }
 
       setTimeout(() => {
         if (submitBtn) {
-          submitBtn.innerHTML = originalText;
           submitBtn.disabled = false;
+          submitBtn.textContent = 'Confirm Reservation';
         }
-        closeModal();
+        if (modalBody) modalBody.style.display = 'none';
+        if (successState) {
+          successState.classList.add('active');
+          if (successMsg && serviceSelect) {
+            successMsg.textContent = serviceSelect.options[serviceSelect.selectedIndex].text;
+          }
+        }
         bookingForm.reset();
-        showToast(`Namaste, ${name}! Your spot for ${service} has been reserved. Check your email for confirmation.`);
       }, 700);
     });
   }
 }
 
 /* ==========================================================================
-   5. CLASS FILTERING (CLASSES PAGE)
+   7. CLASS FILTERS (CLASSES PAGE)
    ========================================================================== */
 function initClassFilters() {
   const filterBtns = document.querySelectorAll('.class-filter-btn');
-  const classCards = document.querySelectorAll('.class-card');
+  const classCards = document.querySelectorAll('.class-row-card');
 
   if (!filterBtns.length || !classCards.length) return;
 
@@ -230,17 +322,18 @@ function initClassFilters() {
 
       classCards.forEach(card => {
         const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue || (category && category.includes(filterValue))) {
-          card.style.display = 'flex';
+        if (filterValue === 'all' || category === filterValue || (filterValue === 'beginner' && card.dataset.level === 'beginner')) {
+          card.style.display = 'grid';
+          setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 50);
+        } else {
           card.style.opacity = '0';
           card.style.transform = 'translateY(15px)';
           setTimeout(() => {
-            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 30);
-        } else {
-          card.style.display = 'none';
+            card.style.display = 'none';
+          }, 300);
         }
       });
     });
@@ -248,11 +341,39 @@ function initClassFilters() {
 }
 
 /* ==========================================================================
-   6. EVENT FILTERING (EVENTS PAGE)
+   8. WEEKLY SCHEDULE DAY TABS (CLASSES PAGE)
+   ========================================================================== */
+function initScheduleDayTabs() {
+  const dayTabs = document.querySelectorAll('.day-tab');
+  const scheduleRows = document.querySelectorAll('.schedule-day-row');
+
+  if (!dayTabs.length || !scheduleRows.length) return;
+
+  dayTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      dayTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      const selectedDay = tab.getAttribute('data-day');
+
+      scheduleRows.forEach(row => {
+        const rowDay = row.getAttribute('data-day');
+        if (selectedDay === 'all' || rowDay === selectedDay) {
+          row.style.display = 'grid';
+        } else {
+          row.style.display = 'none';
+        }
+      });
+    });
+  });
+}
+
+/* ==========================================================================
+   9. EVENT FILTERS (EVENTS PAGE)
    ========================================================================== */
 function initEventFilters() {
   const filterBtns = document.querySelectorAll('.event-filter-btn');
-  const eventCards = document.querySelectorAll('.event-card');
+  const eventCards = document.querySelectorAll('.retreat-card, .event-schedule-row');
 
   if (!filterBtns.length || !eventCards.length) return;
 
@@ -261,19 +382,12 @@ function initEventFilters() {
       filterBtns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      const filterValue = btn.getAttribute('data-filter');
+      const filter = btn.getAttribute('data-filter');
 
       eventCards.forEach(card => {
         const category = card.getAttribute('data-category');
-        if (filterValue === 'all' || category === filterValue) {
-          card.style.display = 'flex';
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(15px)';
-          setTimeout(() => {
-            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          }, 30);
+        if (filter === 'all' || category === filter) {
+          card.style.display = card.classList.contains('retreat-card') ? 'block' : 'grid';
         } else {
           card.style.display = 'none';
         }
@@ -283,224 +397,96 @@ function initEventFilters() {
 }
 
 /* ==========================================================================
-   7. SCHEDULE DAY TABS (CLASSES PAGE)
-   ========================================================================== */
-function initScheduleTabs() {
-  const dayTabs = document.querySelectorAll('.day-tab');
-  const daySchedules = document.querySelectorAll('.day-schedule-content');
-
-  if (!dayTabs.length || !daySchedules.length) return;
-
-  dayTabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      dayTabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-
-      const targetDay = tab.getAttribute('data-day');
-
-      daySchedules.forEach(sched => {
-        if (sched.getAttribute('data-day') === targetDay) {
-          sched.style.display = 'block';
-          sched.style.opacity = '0';
-          setTimeout(() => {
-            sched.style.transition = 'opacity 0.3s ease';
-            sched.style.opacity = '1';
-          }, 20);
-        } else {
-          sched.style.display = 'none';
-        }
-      });
-    });
-  });
-}
-
-/* ==========================================================================
-   8. FAQ ACCORDION
-   ========================================================================== */
-function initFaqAccordion() {
-  const faqItems = document.querySelectorAll('.faq-item');
-  if (!faqItems.length) return;
-
-  faqItems.forEach(item => {
-    const questionBtn = item.querySelector('.faq-question');
-    const answer = item.querySelector('.faq-answer');
-
-    if (!questionBtn || !answer) return;
-
-    questionBtn.addEventListener('click', () => {
-      const isOpen = item.classList.contains('active');
-
-      // Close all other accordions for clean UX
-      faqItems.forEach(otherItem => {
-        if (otherItem !== item) {
-          otherItem.classList.remove('active');
-          const otherAnswer = otherItem.querySelector('.faq-answer');
-          if (otherAnswer) otherAnswer.style.maxHeight = null;
-        }
-      });
-
-      if (isOpen) {
-        item.classList.remove('active');
-        answer.style.maxHeight = null;
-      } else {
-        item.classList.add('active');
-        answer.style.maxHeight = answer.scrollHeight + 'px';
-      }
-    });
-  });
-}
-
-/* ==========================================================================
-   9. CONTACT FORM VALIDATION & SUBMISSION
+   10. CONTACT FORM VALIDATION & TOAST
    ========================================================================== */
 function initContactForm() {
-  const contactForm = document.getElementById('contactForm');
+  const contactForm = document.getElementById('contactInquiryForm');
   if (!contactForm) return;
 
   contactForm.addEventListener('submit', (e) => {
     e.preventDefault();
-
-    let isValid = true;
-    const nameInput = document.getElementById('contactName');
-    const emailInput = document.getElementById('contactEmail');
-    const phoneInput = document.getElementById('contactPhone');
-    const messageInput = document.getElementById('contactMessage');
-
-    const validateField = (input, condition, errorMsgId) => {
-      const errorMsg = document.getElementById(errorMsgId);
-      if (!condition) {
-        input.classList.add('error');
-        if (errorMsg) errorMsg.classList.add('visible');
-        isValid = false;
-      } else {
-        input.classList.remove('error');
-        if (errorMsg) errorMsg.classList.remove('visible');
-      }
-    };
-
-    if (nameInput) validateField(nameInput, nameInput.value.trim().length >= 2, 'nameError');
-    if (emailInput) {
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      validateField(emailInput, emailRegex.test(emailInput.value.trim()), 'emailError');
-    }
-    if (messageInput) validateField(messageInput, messageInput.value.trim().length >= 10, 'messageError');
-
-    if (!isValid) {
-      showToast('Please check the required fields and try again.', 'error');
-      return;
-    }
-
     const submitBtn = contactForm.querySelector('button[type="submit"]');
-    const originalText = submitBtn ? submitBtn.innerHTML : 'Send Message';
     if (submitBtn) {
-      submitBtn.innerHTML = 'Sending Message...';
       submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending Message...';
     }
 
     setTimeout(() => {
       if (submitBtn) {
-        submitBtn.innerHTML = originalText;
         submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Inquiry';
       }
+      showToast('Thank you. Your message has been received with mindfulness.');
       contactForm.reset();
-      showToast('Thank you for reaching out! Our sanctuary hosts will contact you within 24 hours.');
     }, 800);
   });
 }
 
 /* ==========================================================================
-   10. NEWSLETTER SUBSCRIPTION
+   11. NEWSLETTER SUBSCRIPTION
    ========================================================================== */
 function initNewsletterForm() {
-  const newsletterForms = document.querySelectorAll('.newsletter-form');
-  if (!newsletterForms.length) return;
+  const forms = document.querySelectorAll('.newsletter-form');
+  if (!forms.length) return;
 
-  newsletterForms.forEach(form => {
+  forms.forEach(form => {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const input = form.querySelector('.newsletter-input');
-      if (!input) return;
-
-      const email = input.value.trim();
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (!emailRegex.test(email)) {
-        showToast('Please enter a valid email address.', 'error');
-        return;
+      if (input && input.value) {
+        showToast('Welcome to our mindful circle. Seasonal reflections will be sent to your inbox.');
+        input.value = '';
       }
-
-      input.value = '';
-      showToast('Welcome to our mindful circle. You will receive our seasonal reflections and schedules.');
     });
   });
 }
 
 /* ==========================================================================
-   11. TOAST NOTIFICATION COMPONENT
+   12. TOAST NOTIFICATION UTILITY
    ========================================================================== */
-function showToast(message, type = 'success') {
-  let toastContainer = document.querySelector('.toast-container');
-  if (!toastContainer) {
-    toastContainer = document.createElement('div');
-    toastContainer.className = 'toast-container';
-    document.body.appendChild(toastContainer);
+function showToast(message) {
+  let toast = document.querySelector('.toast-notification');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.className = 'toast-notification';
+    document.body.appendChild(toast);
   }
 
-  const toast = document.createElement('div');
-  toast.className = 'toast';
-
-  const iconSvg = type === 'error'
-    ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>`
-    : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>`;
-
   toast.innerHTML = `
-    <span class="toast-icon">${iconSvg}</span>
-    <span class="toast-text">${message}</span>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C5A880" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+      <polyline points="22 4 12 14.01 9 11.01"></polyline>
+    </svg>
+    <span>${message}</span>
   `;
 
-  toastContainer.appendChild(toast);
+  toast.classList.add('show');
 
-  // Trigger animation
-  setTimeout(() => toast.classList.add('show'), 20);
-
-  // Auto remove
   setTimeout(() => {
     toast.classList.remove('show');
-    setTimeout(() => toast.remove(), 400);
   }, 4500);
 }
 
 /* ==========================================================================
-   12. PRIVACY & COOKIE POPUP BANNER
+   13. SMOOTH SCROLL FOR INTERNAL ANCHORS
    ========================================================================== */
-function initCookieBanner() {
-  const cookieBanner = document.getElementById('cookieBanner');
-  if (!cookieBanner) return;
+function initSmoothScroll() {
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId === '#' || targetId.length < 2) return;
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        e.preventDefault();
+        const headerOffset = 80;
+        const elementPosition = targetElement.getBoundingClientRect().top;
+        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
 
-  const consent = localStorage.getItem('prana_cookie_consent');
-  if (!consent) {
-    setTimeout(() => {
-      cookieBanner.classList.add('show');
-    }, 700);
-  }
-
-  const acceptBtn = document.getElementById('cookieAcceptBtn');
-  const essentialBtn = document.getElementById('cookieEssentialBtn');
-
-  if (acceptBtn) {
-    acceptBtn.addEventListener('click', () => {
-      localStorage.setItem('prana_cookie_consent', 'all');
-      cookieBanner.classList.remove('show');
-      showToast('Thank you. Your cookie preferences have been saved.');
+        window.scrollTo({
+          top: offsetPosition,
+          behavior: 'smooth'
+        });
+      }
     });
-  }
-
-  if (essentialBtn) {
-    essentialBtn.addEventListener('click', () => {
-      localStorage.setItem('prana_cookie_consent', 'essential');
-      cookieBanner.classList.remove('show');
-      showToast('Essential cookie mode active.');
-    });
-  }
+  });
 }
-

@@ -3,58 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prāna Sanctuary | Premium Yoga & Mindful Wellness</title>
-  <meta name="description" content="A tranquil sanctuary for holistic yoga, conscious breathwork, and mindful wellness. Experience transformative Vinyasa, Yin, Meditation, and seasonal retreats.">
+  <title>Prāna Sanctuary | Ultra-Premium Yoga & Mindful Wellness</title>
+  <meta name="description" content="An architectural sanctuary for somatic awareness, conscious breath, and quiet restorative balance. Experience transformative Hatha, Vinyasa, Restorative, and seasonal wellness retreats.">
+  <link rel="canonical" href="https://pranasanctuary.com/">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pranasanctuary.com/">
+  <meta property="og:title" content="Prāna Sanctuary | Ultra-Premium Yoga & Mindful Wellness">
+  <meta property="og:description" content="An architectural sanctuary for somatic awareness, conscious breath, and quiet restorative balance.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Stylesheets & Favicon -->
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧘</text></svg>">
+
+  <!-- Schema.org Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Prāna Sanctuary",
+    "description": "Luxury Yoga Studio & Mindful Wellness Retreat",
+    "url": "https://pranasanctuary.com",
+    "logo": "https://pranasanctuary.com/images/logo.png",
+    "telephone": "+1-800-772-6287",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "742 Evergreen Lotus Way",
+      "addressLocality": "Ojai",
+      "addressRegion": "CA",
+      "postalCode": "93023",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 06:30-20:30",
+    "priceRange": "$$$"
+  }
+  </script>
 </head>
 <body>
 
   <!-- ==========================================================================
-       STICKY NAVIGATION BAR
+       NAVIGATION BAR
        ========================================================================== -->
   <header class="site-header" id="siteHeader">
     <div class="container-wide nav-wrapper">
-      <!-- Logo -->
+      
+      <!-- Brand Logo -->
       <a href="index.html" class="brand-logo" aria-label="Prāna Sanctuary Home">
-        <div class="brand-icon">
-          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
-            <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
-            <circle cx="12" cy="12" r="3"/>
+        <div class="brand-symbol" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 2a7 7 0 0 0 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"></path>
+            <circle cx="12" cy="9" r="2.5"></circle>
           </svg>
         </div>
-        <div>
-          PRĀNA
-          <span class="tag">Sanctuary & Living</span>
+        <div class="brand-text">
+          <span class="brand-name">PRĀNA</span>
+          <span class="brand-sub">Sanctuary & Living</span>
         </div>
       </a>
 
       <!-- Desktop Navigation Menu -->
       <nav class="nav-menu" aria-label="Main Navigation">
         <a href="index.html" class="nav-link active">Home</a>
+        <a href="classes.html" class="nav-link">Classes</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="events.html" class="nav-link">Retreats & Events</a>
         <a href="about.html" class="nav-link">About</a>
-        <a href="classes.html" class="nav-link">Yoga Classes</a>
-        <a href="events.html" class="nav-link">Events</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
-      <!-- Nav CTA & Mobile Hamburger -->
-      <div class="nav-cta-wrapper">
-        <button type="button" class="btn btn-primary btn-sm open-booking-modal" id="navBookBtn">
-          <span>Book a Class</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M5 12h14"></path>
-            <path d="M12 5l7 7-7 7"></path>
-          </svg>
-        </button>
-
-        <button type="button" class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+      <!-- Nav Actions (Mobile Toggle) -->
+      <div class="nav-actions">
+        <button type="button" class="mobile-toggle" aria-label="Toggle mobile navigation menu" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
       </div>
+
     </div>
   </header>
 
@@ -62,690 +90,629 @@
   <div class="drawer-backdrop" aria-hidden="true"></div>
   <aside class="mobile-drawer" aria-label="Mobile Navigation Drawer">
     <div class="mobile-nav-links">
-      <a href="index.html" class="active">Home</a>
-      <a href="about.html">About Us</a>
-      <a href="classes.html">Yoga Classes</a>
-      <a href="events.html">Upcoming Events</a>
-      <a href="contact.html">Contact & Studio</a>
+      <a href="index.html" class="active">Home <span>→</span></a>
+      <a href="classes.html">Yoga Classes <span>→</span></a>
+      <a href="#journey">The Journey <span>→</span></a>
+      <a href="events.html">Retreats & Events <span>→</span></a>
+      <a href="about.html">About Sanctuary <span>→</span></a>
+      <a href="contact.html">Contact & Studio <span>→</span></a>
     </div>
     <div class="mobile-drawer-footer">
       <button type="button" class="btn btn-primary btn-lg open-booking-modal" style="width: 100%; margin-bottom: 20px;">
-        Book a Class
+        Reserve Your Mat
       </button>
-      <p style="font-size: 0.85rem; color: var(--color-text-light); text-align: center;">
-        Mon - Sun: 6:30 AM – 8:30 PM<br>
-        hello@pranasanctuary.com
+      <p style="font-size: 0.85rem; color: var(--color-text-muted); text-align: center; line-height: 1.6;">
+        742 Evergreen Lotus Way, Ojai CA<br>
+        Mon – Sun: 6:30 AM – 8:30 PM
       </p>
     </div>
   </aside>
 
   <!-- ==========================================================================
-       1. HERO SECTION
+       MAIN CONTENT
        ========================================================================== -->
-  <main>
-    <section class="hero-home" aria-label="Hero Introduction">
-      <div class="container hero-grid">
-        <!-- Hero Text Content -->
-        <div class="hero-content fade-up">
-          <div class="hero-badge">
-            <span class="hero-badge-pulse"></span>
-            <span>Mindful Movement & Holistic Breath</span>
-          </div>
+  <main id="main-content">
 
-          <h1 class="hero-headline">
-            Awaken Stillness.<br>
-            <span class="highlight">Move with Intention.</span>
-          </h1>
+    <!-- 1. FULL-WIDTH IMMERSIVE EDITORIAL HERO -->
+    <section class="hero-editorial" aria-label="Hero Introduction">
+      <div class="hero-editorial-content fade-up">
+        
+        <span class="hero-tagline-top">Prāna Wellness Sanctuary</span>
 
-          <p class="hero-description">
-            Step into an architectural sanctuary rooted in ancient yogic wisdom, intentional breathwork, and deep restorative tranquility. Reconnect body, mind, and spirit.
-          </p>
+        <h1 class="hero-editorial-headline">
+          <span>YOGA FOR A</span>
+          <span class="serif-italic">Quieter Mind</span>
+        </h1>
 
-          <div class="hero-actions">
-            <button type="button" class="btn btn-primary btn-lg open-booking-modal" id="heroBookClassBtn">
-              <span>Book a Class</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14"></path>
-                <path d="M12 5l7 7-7 7"></path>
-              </svg>
-            </button>
-            <a href="classes.html" class="btn btn-secondary btn-lg" id="heroExploreClassesBtn">
-              Explore Classes
-            </a>
-          </div>
-
-          <div class="hero-stats">
-            <div class="stat-item">
-              <h4>18+</h4>
-              <p>Weekly Classes</p>
-            </div>
-            <div class="stat-item">
-              <h4>12</h4>
-              <p>Master Guides</p>
-            </div>
-            <div class="stat-item">
-              <h4>100%</h4>
-              <p>Organic Materials</p>
-            </div>
-          </div>
+        <div class="hero-pillars">
+          <span>Movement</span>
+          <span>•</span>
+          <span>Breath</span>
+          <span>•</span>
+          <span>Stillness</span>
         </div>
 
-        <!-- Hero Visual Media -->
-        <div class="hero-visual-wrapper fade-up delay-2">
-          <div class="hero-main-img-card">
-            <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1200&q=80" alt="Serene woman practicing mindful yoga pose in golden morning sunlight" loading="eager">
-          </div>
+        <p class="hero-supporting-text">
+          An architectural sanctuary designed for somatic awareness, conscious breath, and nervous system regulation in the peaceful embrace of nature.
+        </p>
 
-          <!-- Floating Info Pill -->
-          <div class="hero-floating-card">
-            <div class="floating-icon">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <polyline points="12 6 12 12 16 14"></polyline>
-              </svg>
-            </div>
-            <div class="floating-text">
-              <h5>Next Flow: 07:30 AM</h5>
-              <p>Sunrise Vinyasa & Prāna Breath</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         2. CORE PILLARS OF PRACTICE
-         ========================================================================== -->
-    <section class="section bg-surface" aria-label="Core Philosophy Pillars">
-      <div class="container">
-        <div class="section-header text-center fade-up">
-          <span class="section-subtitle">Our Four Pillars</span>
-          <h2 class="section-title">The Essence of Our Practice</h2>
-          <p class="section-description">
-            A comprehensive approach to holistic well-being designed to cultivate presence, strength, and inner spaciousness.
-          </p>
-        </div>
-
-        <div class="pillars-grid">
-          <!-- Pillar 1 -->
-          <div class="pillar-card fade-up delay-1">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
-              </svg>
-            </div>
-            <h3>Mindful Asana</h3>
-            <p>
-              An intelligent exploration of anatomical alignment, fluid somatic transitions, and grounded stability tailored to your body.
-            </p>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="pillar-card fade-up delay-2">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-              </svg>
-            </div>
-            <h3>Prānāyāma Breath</h3>
-            <p>
-              Harnessing life force through traditional yogic breathing techniques to regulate the nervous system and calm the mind.
-            </p>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="pillar-card fade-up delay-3">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 6v6l4 2"></path>
-              </svg>
-            </div>
-            <h3>Restorative Stillness</h3>
-            <p>
-              Deep somatic relaxation through Yin, Yoga Nidra, and acoustic sound therapy to release deep-seated physical tension.
-            </p>
-          </div>
-
-          <!-- Pillar 4 -->
-          <div class="pillar-card fade-up delay-4">
-            <div class="pillar-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                <circle cx="9" cy="7" r="4"></circle>
-                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-              </svg>
-            </div>
-            <h3>Sacred Sangha</h3>
-            <p>
-              A non-competitive, warm community where every practitioner is welcomed with gentle reverence and genuine care.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         3. SHORT ABOUT SECTION
-         ========================================================================== -->
-    <section class="section bg-alt" aria-label="About Sanctuary Preview">
-      <div class="container story-grid">
-        <!-- Visual with quote -->
-        <div class="story-visual fade-up">
-          <div class="story-img-main">
-            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80" alt="Sunlit wooden yoga studio with natural linen mats and bamboo plants" loading="lazy">
-          </div>
-          <div class="story-quote-card">
-            <p>“Yoga is not about touching your toes. It is what you learn on the way down.”</p>
-            <span>— The Prāna Philosophy</span>
-          </div>
-        </div>
-
-        <!-- Story Content -->
-        <div class="story-content fade-up delay-2">
-          <span class="section-subtitle">A Sanctuary for Mindful Living</span>
-          <h2>Where Ancient Lineage Meets Modern Stillness</h2>
-          <p>
-            Prāna Sanctuary was created as a peaceful refuge from the ceaseless rhythm of modern life. Built with sustainably sourced cedar, acoustic earthen walls, and soft ambient daylight, our studio provides a sensory container for real restoration.
-          </p>
-          <p>
-            Whether you are taking your very first step onto the mat or deepening a decade-long sadhana, our experienced guides hold space with warmth, precision, and heartfelt presence.
-          </p>
-
-          <div style="margin-top: 32px; display: flex; align-items: center; gap: 24px;">
-            <a href="about.html" class="btn btn-primary" id="homeAboutLearnMore">
-              Our Story & Lineage
-            </a>
-            <a href="about.html#instructors" class="link-arrow">
-              Meet Our Guides
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M5 12h14"></path>
-                <path d="M12 5l7 7-7 7"></path>
-              </svg>
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         4. FEATURED YOGA CLASSES
-         ========================================================================== -->
-    <section class="section" aria-label="Featured Yoga Classes">
-      <div class="container">
-        <div class="section-header text-center fade-up">
-          <span class="section-subtitle">Curated Offerings</span>
-          <h2 class="section-title">Featured Yoga Practices</h2>
-          <p class="section-description">
-            Explore our signature classes crafted for balance, strength, nervous system regulation, and mental clarity.
-          </p>
-        </div>
-
-        <div class="classes-grid">
-          <!-- Class Card 1: Vinyasa Flow -->
-          <article class="class-card fade-up delay-1" data-category="vinyasa">
-            <div class="class-card-media">
-              <img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=800&q=80" alt="Vinyasa Solar Flow dynamic yoga practice" loading="lazy">
-              <div class="class-badges">
-                <span class="badge badge-level">All Levels</span>
-                <span class="badge badge-heat">Warm • 28°C</span>
-              </div>
-              <span class="badge-duration">75 Mins</span>
-            </div>
-            <div class="class-card-body">
-              <h3>Vinyasa Solar Flow</h3>
-              <p class="description">
-                A continuous, rhythmic movement practice synchronizing fluid breath with conscious posture transitions to build heat and stamina.
-              </p>
-              <div class="class-meta-list">
-                <div class="class-meta-item">
-                  <span class="meta-label">Focus</span>
-                  <span class="meta-value">Strength & Dynamic Grace</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Lead Teacher</span>
-                  <span class="meta-value">Elena Vance</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Schedule</span>
-                  <span class="meta-value">Mon, Wed, Fri • 07:30 AM</span>
-                </div>
-              </div>
-              <div class="class-card-footer">
-                <button type="button" class="btn btn-primary btn-sm" data-book-class="Vinyasa Solar Flow">
-                  Book Now
-                </button>
-                <a href="classes.html" class="link-arrow">Details</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Class Card 2: Yin & Restorative (Verified Working Image) -->
-          <article class="class-card fade-up delay-2" data-category="yin">
-            <div class="class-card-media">
-              <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?auto=format&fit=crop&w=800&q=80" alt="Yin and Restorative yoga practitioner holding passive stretch" loading="lazy">
-              <div class="class-badges">
-                <span class="badge badge-level">Beginner Friendly</span>
-              </div>
-              <span class="badge-duration">60 Mins</span>
-            </div>
-            <div class="class-card-body">
-              <h3>Yin & Restorative Stillness</h3>
-              <p class="description">
-                Slow, seated postures held for 3–5 minutes with supportive props to access deep connective tissue, fascia, and profound mental quiet.
-              </p>
-              <div class="class-meta-list">
-                <div class="class-meta-item">
-                  <span class="meta-label">Focus</span>
-                  <span class="meta-value">Fascia Release & Parasympathetic Calm</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Lead Teacher</span>
-                  <span class="meta-value">Maya Sterling</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Schedule</span>
-                  <span class="meta-value">Tue, Thu, Sun • 06:00 PM</span>
-                </div>
-              </div>
-              <div class="class-card-footer">
-                <button type="button" class="btn btn-primary btn-sm" data-book-class="Yin & Restorative Stillness">
-                  Book Now
-                </button>
-                <a href="classes.html" class="link-arrow">Details</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Class Card 3: Meditation -->
-          <article class="class-card fade-up delay-3" data-category="meditation">
-            <div class="class-card-media">
-              <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80" alt="Mindful seated meditation in peaceful sanctuary" loading="lazy">
-              <div class="class-badges">
-                <span class="badge badge-level">Open to All</span>
-              </div>
-              <span class="badge-duration">60 Mins</span>
-            </div>
-            <div class="class-card-body">
-              <h3>Prānāyāma & Sound Bath</h3>
-              <p class="description">
-                Acoustic crystal bowl frequencies paired with guided yogic breathwork to release emotional stagnation and invite spacious clarity.
-              </p>
-              <div class="class-meta-list">
-                <div class="class-meta-item">
-                  <span class="meta-label">Focus</span>
-                  <span class="meta-value">Nervous Reset & Deep Sleep</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Lead Teacher</span>
-                  <span class="meta-value">Devendra Rao</span>
-                </div>
-                <div class="class-meta-item">
-                  <span class="meta-label">Schedule</span>
-                  <span class="meta-value">Wednesday & Saturday • 05:30 PM</span>
-                </div>
-              </div>
-              <div class="class-card-footer">
-                <button type="button" class="btn btn-primary btn-sm" data-book-class="Prānāyāma & Sound Bath">
-                  Book Now
-                </button>
-                <a href="classes.html" class="link-arrow">Details</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div style="text-align: center; margin-top: 50px;" class="fade-up">
-          <a href="classes.html" class="btn btn-secondary btn-lg" id="viewAllClassesBtn">
-            <span>View Full Class Schedule & Guide</span>
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12h14"></path>
-              <path d="M12 5l7 7-7 7"></path>
-            </svg>
+        <div class="hero-cta-group">
+          <button type="button" class="btn btn-primary btn-lg open-booking-modal" id="heroBookClassBtn">
+            <span>Begin Your Practice</span>
+          </button>
+          <a href="classes.html" class="btn btn-secondary btn-lg" id="heroExploreClassesBtn">
+            <span>Explore Offerings</span>
           </a>
         </div>
+
+        <a href="#philosophy" class="hero-scroll-indicator" aria-label="Scroll down to explore philosophy">
+          <span>Scroll to explore</span>
+          <div class="scroll-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Large Cinematic Image Banner -->
+      <div class="hero-cinematic-banner fade-up delay-2">
+        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1800&q=85" alt="Serene woman in mindful meditation surrounded by warm natural light and minimalist architecture" loading="eager">
+        <div class="hero-banner-badge">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span>Daily Sunrise & Sunset Sanctuary Sessions Available</span>
+        </div>
       </div>
     </section>
 
-    <!-- ==========================================================================
-         5. UPCOMING EVENTS & RETREATS TEASER
-         ========================================================================== -->
-    <section class="section bg-alt" aria-label="Upcoming Events & Retreats">
+    <!-- 2. SECTION 2: EDITORIAL PHILOSOPHY -->
+    <section class="philosophy-section" id="philosophy" aria-label="Sanctuary Philosophy">
       <div class="container">
-        <div class="section-header text-center fade-up">
-          <span class="section-subtitle">Workshops & Immersions</span>
-          <h2 class="section-title">Upcoming Gatherings</h2>
-          <p class="section-description">
-            Deepen your practice through specialized weekend immersions, seasonal solstice celebrations, and acoustic sound journeys.
-          </p>
+        
+        <div class="philosophy-grid">
+          
+          <!-- Left Column: Large Editorial Statement -->
+          <div class="philosophy-statement fade-up">
+            <span class="eyebrow">01 / Our Philosophy</span>
+            <h2>
+              Yoga is not something you perform.
+              <span class="serif-italic">It is something you experience.</span>
+            </h2>
+          </div>
+
+          <!-- Right Column: Editorial Body & Metrics -->
+          <div class="philosophy-body fade-up delay-1">
+            <p class="lead">
+              In a world measured by speed and stimulation, Prāna was created as a deliberate counterpoint—a tranquil pavilion where ancient yogic traditions harmonize with modern nervous system science.
+            </p>
+            <p>
+              We view movement not as physical exertion, but as a somatic dialogue. Every posture is guided with biomechanical precision, every breath is calibrated to down-regulate tension, and every session concludes with profound restorative stillness.
+            </p>
+
+            <div class="philosophy-metrics">
+              <div class="philosophy-metric-item">
+                <h4>18+</h4>
+                <p>Weekly Practices</p>
+              </div>
+              <div class="philosophy-metric-item">
+                <h4>12</h4>
+                <p>Master Guides</p>
+              </div>
+              <div class="philosophy-metric-item">
+                <h4>100%</h4>
+                <p>Natural Materials</p>
+              </div>
+            </div>
+
+            <div style="margin-top: 16px;">
+              <a href="about.html" class="text-link">
+                <span>Read Our Heritage & Lineage</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+
+          </div>
+
         </div>
 
-        <div class="events-grid">
-          <!-- Event 1 (Verified Working Image) -->
-          <article class="event-card fade-up delay-1">
-            <div class="event-card-media">
-              <img src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=800&q=80" alt="Ceremonial singing bowls and acoustic sound healing ceremony" loading="lazy">
-              <div class="event-date-badge">
-                <span class="month">Oct</span>
-                <span class="day">18</span>
-              </div>
-              <span class="event-type-badge">Sound Journey</span>
-            </div>
-            <div class="event-card-body">
-              <h3>Full Moon Sound & Cacao Ceremony</h3>
-              <p class="description">
-                An intimate evening of ceremonial organic cacao, sacred intention setting, and a 90-minute immersive alchemy crystal sound bath.
-              </p>
-              <div class="event-details-grid">
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                  <span>06:30 PM – 09:00 PM</span>
-                </div>
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                  <span>Sanctuary Loft</span>
-                </div>
-              </div>
-              <div class="event-card-footer">
-                <span class="event-spots">6 Spots Left</span>
-                <button type="button" class="btn btn-primary btn-sm" data-book-event="Full Moon Sound & Cacao Ceremony">
-                  Register Now
-                </button>
-              </div>
-            </div>
-          </article>
+      </div>
+    </section>
 
-          <!-- Event 2 -->
-          <article class="event-card fade-up delay-2">
-            <div class="event-card-media">
-              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Tranquil misty forest path bathed in soft early morning light" loading="lazy">
-              <div class="event-date-badge">
-                <span class="month">Nov</span>
-                <span class="day">08</span>
-              </div>
-              <span class="event-type-badge">Weekend Retreat</span>
-            </div>
-            <div class="event-card-body">
-              <h3>Autumn Forest & Silence Retreat</h3>
-              <p class="description">
-                A 3-day restorative immersion in the pine valley. Includes organic plant-based nourishment, forest bathing, silent tea meditation, and daily Yin practices.
-              </p>
-              <div class="event-details-grid">
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                  <span>3 Days • All Inclusive</span>
-                </div>
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                  <span>Pine Valley Pavilion</span>
-                </div>
-              </div>
-              <div class="event-card-footer">
-                <span class="event-spots">4 Spots Left</span>
-                <button type="button" class="btn btn-primary btn-sm" data-book-event="Autumn Forest & Silence Retreat">
-                  Register Now
-                </button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Event 3: Masterclass Workshop -->
-          <article class="event-card fade-up delay-3">
-            <div class="event-card-media">
-              <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=800&q=80" alt="Yoga practitioner holding inversion and balance posture on mat" loading="lazy">
-              <div class="event-date-badge">
-                <span class="month">Nov</span>
-                <span class="day">22</span>
-              </div>
-              <span class="event-type-badge">Masterclass</span>
-            </div>
-            <div class="event-card-body">
-              <h3>The Biomechanics of Inversions</h3>
-              <p class="description">
-                A 3-hour deep dive into shoulder girdle stability, core pressurization, and fearless balance. Demystify Handstand, Forearm Balance, and Headstand safely.
-              </p>
-              <div class="event-details-grid">
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                  <span>01:00 PM – 04:00 PM</span>
-                </div>
-                <div class="event-detail-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                  <span>Main Cedar Studio</span>
-                </div>
-              </div>
-              <div class="event-card-footer">
-                <span class="event-spots">8 Spots Left</span>
-                <button type="button" class="btn btn-primary btn-sm" data-book-event="The Biomechanics of Inversions">
-                  Register Now
-                </button>
-              </div>
-            </div>
-          </article>
+    <!-- 3. SECTION 3: THE PRACTICE (EDITORIAL INTERACTIVE LIST) -->
+    <section class="practice-section" id="practices" aria-label="Yoga Practices">
+      <div class="container">
+        
+        <div class="practice-header fade-up">
+          <div>
+            <span class="eyebrow">02 / The Disciplines</span>
+            <h2>Curated Practices for Body & Breath</h2>
+          </div>
+          <a href="classes.html" class="btn btn-secondary btn-sm">View Full Directory</a>
         </div>
 
-        <div style="text-align: center; margin-top: 48px;" class="fade-up">
-          <a href="events.html" class="link-arrow" style="font-size: 1.05rem;">
-            Explore All Workshops & Retreats
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 12h14"></path>
-              <path d="M12 5l7 7-7 7"></path>
-            </svg>
+        <div class="practice-grid">
+          
+          <!-- Interactive List -->
+          <div class="practice-list fade-up">
+            
+            <!-- 01 Hatha -->
+            <div class="practice-item active" 
+                 data-img="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1000&q=80"
+                 data-title="Hatha Alignment & Stillness"
+                 data-desc="Grounding postures held with breath awareness to cultivate structural alignment, cellular stability, and focused presence.">
+              <div class="practice-item-content">
+                <span class="practice-num">01</span>
+                <div class="practice-title-wrap">
+                  <h3>HATHA</h3>
+                  <span class="practice-tags">Grounding • Alignment • Somatic Awareness</span>
+                </div>
+              </div>
+              <div class="practice-arrow" aria-hidden="true">→</div>
+            </div>
+
+            <!-- 02 Vinyasa -->
+            <div class="practice-item" 
+                 data-img="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=1000&q=80"
+                 data-title="Vinyasa Solar Flow"
+                 data-desc="An unbroken moving meditation synchronizing rhythmic inhalation and exhalation with dynamic, intentional transitions.">
+              <div class="practice-item-content">
+                <span class="practice-num">02</span>
+                <div class="practice-title-wrap">
+                  <h3>VINYASA</h3>
+                  <span class="practice-tags">Fluid Movement • Vital Breath • Heat</span>
+                </div>
+              </div>
+              <div class="practice-arrow" aria-hidden="true">→</div>
+            </div>
+
+            <!-- 03 Restorative & Yin -->
+            <div class="practice-item" 
+                 data-img="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1000&q=80"
+                 data-title="Restorative & Deep Yin"
+                 data-desc="Passive, supported floor postures held for extended periods to release deep myofascial tension and soothe the parasympathetic nervous system.">
+              <div class="practice-item-content">
+                <span class="practice-num">03</span>
+                <div class="practice-title-wrap">
+                  <h3>RESTORATIVE & YIN</h3>
+                  <span class="practice-tags">Deep Release • Nervous System • Recovery</span>
+                </div>
+              </div>
+              <div class="practice-arrow" aria-hidden="true">→</div>
+            </div>
+
+            <!-- 04 Prānāyāma & Sound -->
+            <div class="practice-item" 
+                 data-img="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=1000&q=80"
+                 data-title="Prānāyāma & Acoustic Sound"
+                 data-desc="Ancient breath ratios paired with Tibetan singing bowls and overtone gongs to clear energetic stagnation and recalibrate brainwaves.">
+              <div class="practice-item-content">
+                <span class="practice-num">04</span>
+                <div class="practice-title-wrap">
+                  <h3>PRĀṆĀYĀMA & SOUND</h3>
+                  <span class="practice-tags">Breath Calibration • Resonance • Clarity</span>
+                </div>
+              </div>
+              <div class="practice-arrow" aria-hidden="true">→</div>
+            </div>
+
+            <!-- 05 Meditation -->
+            <div class="practice-item" 
+                 data-img="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1000&q=80"
+                 data-title="Silent Meditation & Mindfulness"
+                 data-desc="Guided and silent contemplative inquiries to foster emotional equanimity, mental spaciousness, and undisturbed presence.">
+              <div class="practice-item-content">
+                <span class="practice-num">05</span>
+                <div class="practice-title-wrap">
+                  <h3>MEDITATION</h3>
+                  <span class="practice-tags">Silent Inquiry • Presence • Equilibrium</span>
+                </div>
+              </div>
+              <div class="practice-arrow" aria-hidden="true">→</div>
+            </div>
+
+          </div>
+
+          <!-- Featured Dynamic Preview Card -->
+          <div class="practice-preview-card fade-up delay-2" aria-live="polite">
+            <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1000&q=80" 
+                 alt="Preview of Hatha Alignment Yoga" 
+                 id="practicePreviewImg" 
+                 class="practice-preview-img">
+            <div class="practice-preview-overlay">
+              <h4 id="practicePreviewTitle">Hatha Alignment & Stillness</h4>
+              <p id="practicePreviewDesc">Grounding postures held with breath awareness to cultivate structural alignment, cellular stability, and focused presence.</p>
+              <div>
+                <button type="button" class="btn btn-terracotta btn-sm open-booking-modal" data-book-class="Hatha Alignment">
+                  Reserve a Mat
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. SECTION 4: FULL-WIDTH CINEMATIC VISUAL BREAK -->
+    <section class="cinematic-break-section" aria-label="Mindful Reflection">
+      <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=2000&q=85" 
+           alt="Tranquil misty morning landscape in the natural yoga sanctuary hills" 
+           class="cinematic-bg-img" 
+           loading="lazy">
+      
+      <div class="cinematic-content fade-up">
+        <span class="cinematic-caption">The Sanctuary Cadence</span>
+        <blockquote class="cinematic-quote">
+          <span>Breathe deeper.</span>
+          <span>Move slower.</span>
+          <span>Live more consciously.</span>
+        </blockquote>
+        <a href="about.html" class="btn btn-outline-light btn-sm">Explore Our Space & Architecture</a>
+      </div>
+    </section>
+
+    <!-- 5. SECTION 5: JOURNEY / PROGRESSIVE STORYTELLING -->
+    <section class="journey-section" id="journey" aria-label="The Sanctuary Journey">
+      <div class="container">
+        
+        <div class="journey-header fade-up">
+          <span class="eyebrow">03 / The Experience</span>
+          <h2>A Ritualized Journey in Five Stages</h2>
+          <p>Each visit to Prāna is structured to gently guide you from outer chaos into deep internal equilibrium.</p>
+        </div>
+
+        <div class="journey-stages fade-up delay-1">
+          
+          <!-- Stage 1 -->
+          <article class="journey-card">
+            <div>
+              <div class="journey-num">01</div>
+              <h3 class="journey-title">ARRIVE</h3>
+              <p class="journey-desc">Step across the cedar threshold, surrender personal devices, and acclimate in our warm herbal tea lounge.</p>
+            </div>
+            <span class="badge-tag">Decompression</span>
+          </article>
+
+          <!-- Stage 2 -->
+          <article class="journey-card">
+            <div>
+              <div class="journey-num">02</div>
+              <h3 class="journey-title">BREATHE</h3>
+              <p class="journey-desc">Guided rhythmic pranayama to slow heart rate variability and synchronize breath with the room.</p>
+            </div>
+            <span class="badge-tag">Regulation</span>
+          </article>
+
+          <!-- Stage 3 -->
+          <article class="journey-card">
+            <div>
+              <div class="journey-num">03</div>
+              <h3 class="journey-title">MOVE</h3>
+              <p class="journey-desc">Anatomically precise somatic postures designed to build strength, release tension, and open channels.</p>
+            </div>
+            <span class="badge-tag">Integration</span>
+          </article>
+
+          <!-- Stage 4 -->
+          <article class="journey-card">
+            <div>
+              <div class="journey-num">04</div>
+              <h3 class="journey-title">REST</h3>
+              <p class="journey-desc">Extended restorative savasana beneath weighted organic linen blankets with live acoustic resonance.</p>
+            </div>
+            <span class="badge-tag">Regeneration</span>
+          </article>
+
+          <!-- Stage 5 -->
+          <article class="journey-card">
+            <div>
+              <div class="journey-num">05</div>
+              <h3 class="journey-title">RETURN</h3>
+              <p class="journey-desc">Re-enter daily life with grounded composure, heightened mental clarity, and somatic ease.</p>
+            </div>
+            <span class="badge-tag">Equanimity</span>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. SECTION 6: UPCOMING CLASSES & EDITORIAL SCHEDULE -->
+    <section class="schedule-section" id="schedule" aria-label="Upcoming Class Schedule">
+      <div class="container">
+        
+        <div class="schedule-header fade-up">
+          <div>
+            <span class="eyebrow">04 / Daily Practice</span>
+            <h2>Upcoming Sanctuary Schedule</h2>
+          </div>
+          <a href="classes.html#schedule-grid" class="text-link">
+            <span>View Full 7-Day Timetable</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
           </a>
         </div>
-      </div>
-    </section>
 
-    <!-- ==========================================================================
-         6. PRACTITIONER TESTIMONIALS
-         ========================================================================== -->
-    <section class="section bg-surface" aria-label="Practitioner Experiences">
-      <div class="container">
-        <div class="section-header text-center fade-up">
-          <span class="section-subtitle">Community Voices</span>
-          <h2 class="section-title">Words from Our Practitioners</h2>
-          <p class="section-description">
-            Hear from members of our sangha who have made Prāna their space for daily stillness and grounding.
-          </p>
-        </div>
-
-        <div class="testimonials-grid">
-          <!-- Testimonial 1 -->
-          <div class="testimonial-card fade-up delay-1">
-            <div>
-              <div class="stars-rating" aria-label="5 stars rating">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="testimonial-quote">
-                “Walking into Prāna immediately drops my shoulders two inches. The teachers are deeply knowledgeable and honor the roots of the practice without dogma.”
-              </p>
-            </div>
-            <div class="testimonial-author">
-              <div class="author-avatar">
-                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Practitioner portrait - Clara Harrison" loading="lazy">
-              </div>
-              <div class="author-info">
-                <h5>Clara Harrison</h5>
-                <span>Practicing for 3 Years • Architect</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Testimonial 2 -->
-          <div class="testimonial-card fade-up delay-2">
-            <div>
-              <div class="stars-rating" aria-label="5 stars rating">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="testimonial-quote">
-                “The sound baths and Yin classes have fundamentally rewired my evening routine. It is the cleanest, most serene sanctuary I have ever practiced in.”
-              </p>
-            </div>
-            <div class="testimonial-author">
-              <div class="author-avatar">
-                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Practitioner portrait - Julian Mercer" loading="lazy">
-              </div>
-              <div class="author-info">
-                <h5>Julian Mercer</h5>
-                <span>Practicing for 1.5 Years • Writer</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Testimonial 3 -->
-          <div class="testimonial-card fade-up delay-3">
-            <div>
-              <div class="stars-rating" aria-label="5 stars rating">
-                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-              </div>
-              <p class="testimonial-quote">
-                “As a complete beginner, I was worried about feeling out of place. The guides here made me feel welcome, respected, and safe from minute one.”
-              </p>
-            </div>
-            <div class="testimonial-author">
-              <div class="author-avatar">
-                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=150&q=80" alt="Practitioner portrait - Ananya Sharma" loading="lazy">
-              </div>
-              <div class="author-info">
-                <h5>Ananya Sharma</h5>
-                <span>Practicing for 6 Months • Designer</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         7. FINAL CALL TO ACTION
-         ========================================================================== -->
-    <section class="section" style="padding-top: 20px; padding-bottom: 90px;" aria-label="Final Sanctuary Call to Action">
-      <div class="container">
-        <div class="cta-sanctuary fade-up">
-          <div class="cta-content">
-            <span class="section-subtitle" style="color: var(--color-accent); margin-bottom: 14px;">Your Practice Awaits</span>
-            <h2>Begin Your Journey Within</h2>
-            <p>
-              Step through our cedar doors and rediscover the natural rhythm of your breath. Reserve your mat today or explore our welcoming introductory offerings.
-            </p>
-            <div class="cta-buttons">
-              <button type="button" class="btn btn-accent btn-lg open-booking-modal" id="footerCtaBookBtn">
-                Book Your First Class
+        <div class="schedule-table-wrap fade-up delay-1">
+          
+          <!-- Row 1 -->
+          <div class="schedule-row">
+            <div class="schedule-date">Every Mon & Wed</div>
+            <div class="schedule-title">Sunrise Vinyasa & Prāna Flow</div>
+            <div class="schedule-time">07:00 – 08:15 AM</div>
+            <div class="schedule-guide">Guide: Elena Vance</div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-primary btn-sm open-booking-modal" data-book-class="Sunrise Vinyasa">
+                Reserve →
               </button>
-              <a href="contact.html" class="btn btn-white-outline btn-lg" id="footerCtaContactBtn">
-                Visit the Studio
+            </div>
+          </div>
+
+          <!-- Row 2 -->
+          <div class="schedule-row">
+            <div class="schedule-date">Every Tuesday</div>
+            <div class="schedule-title">Hatha Alignment & Stability</div>
+            <div class="schedule-time">09:30 – 10:45 AM</div>
+            <div class="schedule-guide">Guide: David K. Chen</div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-primary btn-sm open-booking-modal" data-book-class="Hatha Alignment">
+                Reserve →
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 3 -->
+          <div class="schedule-row">
+            <div class="schedule-date">Every Thursday</div>
+            <div class="schedule-title">Acoustic Sound & Deep Yin</div>
+            <div class="schedule-time">06:00 – 07:15 PM</div>
+            <div class="schedule-guide">Guide: Maya Sterling</div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-primary btn-sm open-booking-modal" data-book-class="Acoustic Sound & Deep Yin">
+                Reserve →
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 4 -->
+          <div class="schedule-row">
+            <div class="schedule-date">Every Saturday</div>
+            <div class="schedule-title">Weekend Prānāyāma Masterclass</div>
+            <div class="schedule-time">08:30 – 10:00 AM</div>
+            <div class="schedule-guide">Guide: Elena Vance</div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-primary btn-sm open-booking-modal" data-book-class="Weekend Prānāyāma">
+                Reserve →
+              </button>
+            </div>
+          </div>
+
+          <!-- Row 5 -->
+          <div class="schedule-row">
+            <div class="schedule-date">Every Sunday</div>
+            <div class="schedule-title">Candlelight Savasana & Nidra</div>
+            <div class="schedule-time">07:00 – 08:30 PM</div>
+            <div class="schedule-guide">Guide: Julian Thorne</div>
+            <div class="schedule-action">
+              <button type="button" class="btn btn-primary btn-sm open-booking-modal" data-book-class="Candlelight Savasana & Nidra">
+                Reserve →
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. SECTION 7: INSTRUCTOR / FOUNDER SECTION -->
+    <section class="founder-section" aria-label="Founder & Lead Guide">
+      <div class="container">
+        
+        <div class="founder-grid">
+          
+          <!-- Founder Image -->
+          <div class="founder-media fade-up">
+            <div class="founder-img-card">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=1000&q=80" 
+                   alt="Elena Vance, Founder & Somatic Movement Guide" 
+                   loading="lazy">
+            </div>
+            <div class="founder-caption">
+              “True strength begins when we stop resisting stillness.”
+            </div>
+          </div>
+
+          <!-- Founder Info -->
+          <div class="founder-info fade-up delay-1">
+            <span class="eyebrow">05 / Lead Guide & Founder</span>
+            <h2>Elena Vance</h2>
+            <span class="founder-role">E-RYT 500 • Somatic Movement Specialist</span>
+            
+            <p>
+              With over sixteen years immersed in Ashtanga, Iyengar, and somatic trauma recovery traditions across Rishikesh and Kyoto, Elena established Prāna as a sanctuary devoid of commercial rush.
+            </p>
+            <p>
+              Her teaching integrates precise joint mechanics with ancient breath ratios, inviting students to discover effortless poise rather than forced flexibility.
+            </p>
+
+            <div style="margin-top: 12px;">
+              <a href="about.html" class="btn btn-secondary btn-sm">
+                <span>Meet Our Full Teaching Collective</span>
               </a>
             </div>
           </div>
+
         </div>
+
       </div>
     </section>
+
+    <!-- 8. SECTION 8: SINGLE-FOCUS TESTIMONIAL CAROUSEL -->
+    <section class="testimonial-section" aria-label="Student Testimonials">
+      <div class="container">
+        
+        <div class="testimonial-container fade-up">
+          <span class="eyebrow">06 / Sanctuary Reflections</span>
+
+          <div class="testimonial-slider" role="region" aria-live="polite">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide active">
+              <blockquote class="testimonial-quote">
+                “The practice at Prāna gave me a space to slow down, regulate my nervous system, and reconnect with what is essential.”
+              </blockquote>
+              <div class="testimonial-author">Claire M.</div>
+              <div class="testimonial-location">Sanctuary Practitioner • 3 Years</div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-quote">
+                “An architectural masterwork of calm. The sound baths and evening Yin have transformed how I manage executive stress.”
+              </blockquote>
+              <div class="testimonial-author">Julian R.</div>
+              <div class="testimonial-location">Private Studio Member</div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <blockquote class="testimonial-quote">
+                “No judgment, no aggressive postures. Simply profound breathwork, impeccable alignment, and restorative quiet.”
+              </blockquote>
+              <div class="testimonial-author">Dr. Sophia Patel</div>
+              <div class="testimonial-location">Integrative Medicine Physician</div>
+            </div>
+
+          </div>
+
+          <!-- Pagination Dots -->
+          <div class="testimonial-controls" aria-label="Testimonial carousel controls">
+            <button type="button" class="testimonial-dot active" aria-label="Go to testimonial slide 1"></button>
+            <button type="button" class="testimonial-dot" aria-label="Go to testimonial slide 2"></button>
+            <button type="button" class="testimonial-dot" aria-label="Go to testimonial slide 3"></button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. SECTION 9: FINAL DRAMATIC CTA -->
+    <section class="closing-cta-section" aria-label="Begin Your Practice">
+      <div class="container">
+        
+        <div class="closing-cta-content fade-up">
+          <span class="eyebrow on-dark">Reserve Your Mat</span>
+          <h2>Make Space for Stillness.</h2>
+          <p>
+            Begin your yoga journey with an intentional practice designed around your body, your breath, and your everyday wellbeing.
+          </p>
+          <button type="button" class="btn btn-terracotta btn-lg open-booking-modal" id="footerBookFirstClassBtn">
+            <span>Book Your First Class</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
   </main>
 
   <!-- ==========================================================================
-       FOOTER
+       SITE FOOTER
        ========================================================================== -->
-  <footer class="site-footer" aria-label="Site Footer">
-    <div class="container footer-grid">
-      <!-- Col 1: Brand & Ethos -->
-      <div class="footer-brand">
-        <a href="index.html" class="brand-logo" style="color: #FFFFFF;">
-          <div class="brand-icon" style="color: var(--color-accent);">
-            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
-              <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
-              <circle cx="12" cy="12" r="3"/>
-            </svg>
+  <footer class="site-footer">
+    <div class="container-wide">
+      
+      <div class="footer-grid">
+        
+        <!-- Brand & Statement -->
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand-symbol" style="color: var(--color-gold);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a7 7 0 0 0 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"></path>
+                <circle cx="12" cy="9" r="2.5"></circle>
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name">PRĀNA</span>
+              <span class="brand-sub">Sanctuary & Living</span>
+            </div>
           </div>
-          PRĀNA
-        </a>
-        <p>
-          A quiet space for mindful movement, traditional pranayama, and holistic rest. Built with intention in harmony with nature.
-        </p>
-        <div class="social-links" style="margin-top: 0; padding-top: 0; border-top: none;">
-          <a href="#" class="social-btn" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-          </a>
-          <a href="#" class="social-btn" aria-label="YouTube">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
-          </a>
-          <a href="#" class="social-btn" aria-label="Spotify">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 11.5c2.5-1 6-1 8.5 0"></path><path d="M9 14.5c2-.7 4.5-.7 6.5 0"></path><path d="M7 8.5c3.5-1.5 8.5-1.5 12 0"></path></svg>
-          </a>
+          <p class="footer-statement">
+            A tranquil sanctuary dedicated to somatic awareness, intentional movement, and conscious living.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="footer-col">
+          <h4>Sanctuary</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="classes.html">Yoga Classes</a>
+            <a href="events.html">Retreats & Events</a>
+            <a href="about.html">About & Lineage</a>
+            <a href="contact.html">Studio & Contact</a>
+          </div>
+        </div>
+
+        <!-- Offerings -->
+        <div class="footer-col">
+          <h4>Practices</h4>
+          <div class="footer-links">
+            <a href="classes.html?filter=hatha">Hatha Alignment</a>
+            <a href="classes.html?filter=vinyasa">Vinyasa Solar Flow</a>
+            <a href="classes.html?filter=yin">Restorative & Yin</a>
+            <a href="classes.html?filter=meditation">Prānāyāma & Sound</a>
+            <a href="contact.html">Private 1-on-1 Sessions</a>
+          </div>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="footer-col">
+          <h4>Mindful Dispatch</h4>
+          <p style="font-size: 0.85rem; color: var(--color-text-muted-dark); margin-bottom: 16px;">
+            Receive seasonal essays on somatic wellness, retreat invitations, and lunar schedule updates.
+          </p>
+          <form class="newsletter-form" aria-label="Subscribe to Prāna newsletter">
+            <div class="newsletter-input-group">
+              <input type="email" class="newsletter-input" placeholder="Your email address..." required aria-label="Email address">
+              <button type="submit" class="newsletter-btn">Subscribe</button>
+            </div>
+            <span class="newsletter-note">We respect your privacy. Unsubscribe at any time.</span>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Legal -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 Prāna Sanctuary & Living. All rights reserved.
+        </div>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-conditions.html">Terms & Conditions</a>
+          <a href="cookie-policy.html">Cookie Policy</a>
+          <a href="disclaimer.html">Disclaimer</a>
+          <a href="sitemap.html">Sitemap</a>
         </div>
       </div>
 
-      <!-- Col 2: Navigation Links -->
-      <div class="footer-col">
-        <h4>Sanctuary</h4>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="about.html">Our Philosophy & Story</a>
-          <a href="about.html#instructors">Master Teachers</a>
-          <a href="classes.html">Yoga Classes & Schedule</a>
-          <a href="events.html">Workshops & Retreats</a>
-          <a href="contact.html">Studio Location & Contact</a>
-        </div>
-      </div>
-
-      <!-- Col 3: Hours & Location -->
-      <div class="footer-col">
-        <h4>Visiting Hours</h4>
-        <p style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 16px;">
-          <strong>Monday – Friday:</strong><br>06:30 AM – 08:30 PM<br>
-          <strong>Saturday – Sunday:</strong><br>07:30 AM – 07:00 PM
-        </p>
-        <p style="font-size: 0.9rem; color: var(--color-accent);">
-          142 Lotus Pavilion Way, Cedar Ridge
-        </p>
-      </div>
-
-      <!-- Col 4: Seasonal Reflections Newsletter -->
-      <div class="footer-col">
-        <h4>Mindful Journal</h4>
-        <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;">
-          Receive seasonal yogic reflections, breathwork guides, and retreat announcements.
-        </p>
-        <form class="newsletter-form" id="footerNewsletterForm">
-          <input type="email" class="newsletter-input" placeholder="Your email address..." required aria-label="Email address for newsletter">
-          <button type="submit" class="btn btn-accent btn-sm">Join</button>
-        </form>
-      </div>
-    </div>
-
-    <!-- Bottom Copyright & Legal Policy Links -->
-    <div class="container footer-bottom">
-      <p>© 2026 Prāna Sanctuary & Wellness. Dedicated to conscious living and mindful movement.</p>
-      <div style="display: flex; gap: 20px; flex-wrap: wrap;">
-        <a href="privacy-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Privacy Policy</a>
-        <a href="cookie-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Cookie Policy</a>
-        <a href="terms-conditions.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Terms & Etiquette</a>
-        <a href="disclaimer.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Disclaimer</a>
-        <a href="sitemap.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Sitemap</a>
-      </div>
     </div>
   </footer>
 
   <!-- ==========================================================================
-       HERO COOKIE & PRIVACY POPUP
+       UNIVERSAL BOOKING MODAL
        ========================================================================== -->
-  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie & Privacy Preferences">
-    <div class="cookie-text">
-      <strong>Respecting Your Privacy &amp; Natural Experience:</strong> We use essential and privacy-friendly cookies to enhance your browsing experience and remember program preferences. We do not sell your data or deploy intrusive commercial trackers.
-    </div>
-    <div class="cookie-actions">
-      <button type="button" class="cookie-btn-accept" id="cookieAcceptBtn">Accept All</button>
-      <button type="button" class="cookie-btn-secondary" id="cookieEssentialBtn">Essential Only</button>
-      <a href="cookie-policy.html" class="cookie-btn-secondary" style="display: inline-flex; align-items: center; justify-content: center;">Cookie Policy</a>
-    </div>
-  </div>
-
-  <!-- ==========================================================================
-       GLOBAL BOOKING MODAL
-       ========================================================================== -->
-  <div class="modal-backdrop" id="bookingModalBackdrop" aria-modal="true" role="dialog" aria-labelledby="modalTitle">
-    <div class="booking-modal">
+  <div class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-window">
+      
       <button type="button" class="modal-close-btn" aria-label="Close booking modal">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -753,65 +720,84 @@
         </svg>
       </button>
 
-      <div class="modal-header">
-        <span class="section-subtitle">Reserve Your Spot</span>
-        <h3 id="modalTitle">Book Your Mat at Prāna</h3>
-        <p>Select your class or retreat. We provide organic mats, organic linen bolsters, and herbal tea.</p>
+      <div id="modalBody">
+        <div class="modal-header">
+          <span class="eyebrow">Reservation</span>
+          <h3 id="modalHeading">Reserve Your Mat</h3>
+          <p style="font-size: 0.92rem; color: var(--color-text-muted);">
+            Join us in the quiet sanctuary. Mat, organic bolsters, and herbal infusion are provided.
+          </p>
+        </div>
+
+        <form id="bookingForm" aria-label="Class Reservation Form">
+          
+          <div class="form-group">
+            <label for="bookingService" class="form-label">Select Practice or Gathering</label>
+            <select id="bookingService" class="form-control" required>
+              <option value="Sunrise Vinyasa & Prāna Flow">Sunrise Vinyasa & Prāna Flow (07:00 AM)</option>
+              <option value="Hatha Alignment & Stability">Hatha Alignment & Stability (09:30 AM)</option>
+              <option value="Acoustic Sound & Deep Yin">Acoustic Sound & Deep Yin (06:00 PM)</option>
+              <option value="Weekend Prānāyāma Masterclass">Weekend Prānāyāma Masterclass (08:30 AM)</option>
+              <option value="Candlelight Savasana & Nidra">Candlelight Savasana & Nidra (07:00 PM)</option>
+              <option value="Autumn Forest Retreat">Autumn Forest Immersion Retreat</option>
+              <option value="Private 1-on-1 Somatic Practice">Private 1-on-1 Somatic Session</option>
+            </select>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="bookingName" class="form-label">Full Name</label>
+              <input type="text" id="bookingName" class="form-control" placeholder="Elena Vance" required>
+            </div>
+            <div class="form-group">
+              <label for="bookingEmail" class="form-label">Email Address</label>
+              <input type="email" id="bookingEmail" class="form-control" placeholder="elena@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="bookingPhone" class="form-label">Phone (SMS Reminder)</label>
+              <input type="tel" id="bookingPhone" class="form-control" placeholder="+1 (555) 000-0000">
+            </div>
+            <div class="form-group">
+              <label for="bookingDate" class="form-label">Preferred Date</label>
+              <input type="date" id="bookingDate" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bookingNotes" class="form-label">Somatic Notes / Physical Considerations</label>
+            <textarea id="bookingNotes" class="form-control" rows="2" placeholder="Let us know about injuries, pregnancy, or special intentions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 10px;">
+            <span>Confirm Reservation</span>
+          </button>
+
+        </form>
       </div>
 
-      <form id="bookingForm">
-        <div class="form-group">
-          <label for="bookingService" class="form-label">Select Practice or Event</label>
-          <select id="bookingService" class="form-control" required>
-            <option value="Vinyasa Solar Flow">Vinyasa Solar Flow (75 min)</option>
-            <option value="Yin & Restorative Stillness">Yin & Restorative Stillness (60 min)</option>
-            <option value="Prānāyāma & Sound Bath">Prānāyāma & Sound Bath (60 min)</option>
-            <option value="Hatha Alignment & Asana">Hatha Alignment & Asana (75 min)</option>
-            <option value="Sunrise Kundalini & Breath">Sunrise Kundalini & Breath (60 min)</option>
-            <option value="Beginner Gentle Yoga">Beginner Gentle Yoga (60 min)</option>
-            <option value="Full Moon Sound & Cacao Ceremony">Full Moon Sound & Cacao Ceremony (Workshop)</option>
-            <option value="Autumn Forest & Silence Retreat">Autumn Forest & Silence Retreat (Retreat)</option>
-          </select>
+      <!-- Success State -->
+      <div id="modalSuccessState" class="modal-success-state">
+        <div class="success-icon-wrap" aria-hidden="true">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
         </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="bookingName" class="form-label">Full Name</label>
-            <input type="text" id="bookingName" class="form-control" placeholder="e.g. Sarah Jenkins" required>
-          </div>
-          <div class="form-group">
-            <label for="bookingEmail" class="form-label">Email Address</label>
-            <input type="email" id="bookingEmail" class="form-control" placeholder="sarah@example.com" required>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="bookingPhone" class="form-label">Phone Number</label>
-            <input type="tel" id="bookingPhone" class="form-control" placeholder="+1 (555) 000-0000">
-          </div>
-          <div class="form-group">
-            <label for="bookingDate" class="form-label">Preferred Date</label>
-            <input type="date" id="bookingDate" class="form-control" value="2026-08-25">
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="bookingNotes" class="form-label">Special Notes or Injuries (Optional)</label>
-          <input type="text" id="bookingNotes" class="form-control" placeholder="e.g. First time practicing, wrist sensitivity...">
-        </div>
-
-        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 10px;">
-          Confirm Reservation
-        </button>
-
-        <p style="text-align: center; font-size: 0.8rem; color: var(--color-text-light); margin-top: 14px;">
-          ✨ Free cancellation up to 4 hours prior to class start.
+        <h3 style="font-size: 1.8rem; margin-bottom: 8px;">Your Mat is Reserved</h3>
+        <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6; margin-bottom: 20px;">
+          We look forward to welcoming you to <strong id="successServiceName">Sunrise Vinyasa</strong>. A confirmation email and calendar invitation have been sent to your inbox.
         </p>
-      </form>
+        <button type="button" class="btn btn-secondary btn-sm" onclick="document.querySelector('.modal-backdrop').classList.remove('active')">
+          Close Window
+        </button>
+      </div>
+
     </div>
   </div>
 
+  <!-- Scripts -->
   <script src="js/main.js"></script>
 </body>
 </html>
