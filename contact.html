@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Studio Location | Prāna Sanctuary</title>
+  <meta name="description" content="Connect with Prāna Sanctuary. Inquire about private sessions, class reservations, retreats, or visit our tranquil studio pavilion.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       STICKY NAVIGATION BAR
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container-wide nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Prāna Sanctuary Home">
+        <div class="brand-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
+            <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <div>
+          PRĀNA
+          <span class="tag">Sanctuary & Living</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="classes.html" class="nav-link">Yoga Classes</a>
+        <a href="events.html" class="nav-link">Events</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-cta-wrapper">
+        <button type="button" class="btn btn-primary btn-sm open-booking-modal">
+          <span>Book a Class</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="M12 5l7 7-7 7"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="classes.html">Yoga Classes</a>
+      <a href="events.html">Upcoming Events</a>
+      <a href="contact.html" class="active">Contact & Studio</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-lg open-booking-modal" style="width: 100%; margin-bottom: 20px;">
+        Book a Class
+      </button>
+      <p style="font-size: 0.85rem; color: var(--color-text-light); text-align: center;">
+        Mon - Sun: 6:30 AM – 8:30 PM<br>
+        hello@pranasanctuary.com
+      </p>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       PAGE HERO
+       ========================================================================== -->
+  <main>
+    <section class="page-hero" aria-label="Contact Page Hero">
+      <div class="container page-hero-content fade-up">
+        <span class="section-subtitle">We Are Here For You</span>
+        <h1 class="page-hero-title">Connect with Our Sanctuary</h1>
+        <p class="page-hero-description">
+          Whether you have questions about our practices, wish to inquire about private 1-on-1 sessions, or simply want to say hello, we are here to support you.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CONTACT FORM & LOCATION INFO
+         ========================================================================== -->
+    <section class="section bg-surface" aria-label="Contact Section">
+      <div class="container">
+        <div class="contact-layout">
+          
+          <!-- Contact Form Card -->
+          <div class="contact-form-card fade-up">
+            <span class="section-subtitle">Send an Inquiry</span>
+            <h2 style="margin-bottom: 12px;">How May We Assist Your Practice?</h2>
+            <p style="margin-bottom: 28px; font-size: 0.95rem;">
+              Fill out the form below and our sanctuary host will reply within 24 hours.
+            </p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName" class="form-label">Your Name *</label>
+                  <input type="text" id="contactName" class="form-control" placeholder="e.g. Maya Lin" required>
+                  <span class="error-message" id="nameError">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactEmail" class="form-label">Email Address *</label>
+                  <input type="email" id="contactEmail" class="form-control" placeholder="maya@example.com" required>
+                  <span class="error-message" id="emailError">Please provide a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactPhone" class="form-label">Phone Number</label>
+                  <input type="tel" id="contactPhone" class="form-control" placeholder="+1 (555) 000-0000">
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject" class="form-label">Inquiry Subject</label>
+                  <select id="contactSubject" class="form-control">
+                    <option value="class-inquiry">Class Booking & Schedule</option>
+                    <option value="private-session">Private 1-on-1 Guidance</option>
+                    <option value="retreats">Workshops & Retreats</option>
+                    <option value="corporate">Corporate Mindful Wellness</option>
+                    <option value="general">General Studio Question</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Your Message *</label>
+                <textarea id="contactMessage" class="form-control" placeholder="Tell us how we can help you or share any physical considerations..." required></textarea>
+                <span class="error-message" id="messageError">Please enter a message of at least 10 characters.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Studio Location & Details Card -->
+          <div class="contact-info-card fade-up delay-2">
+            <h3>Sanctuary Coordinates</h3>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="info-text">
+                <h5>Physical Address</h5>
+                <p>142 Lotus Pavilion Way<br>Cedar Ridge Valley, CA 94920</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="info-text">
+                <h5>Email Inquiries</h5>
+                <p><a href="mailto:hello@pranasanctuary.com">hello@pranasanctuary.com</a><br><a href="mailto:retreats@pranasanctuary.com">retreats@pranasanctuary.com</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="info-text">
+                <h5>Telephone</h5>
+                <p>+1 (415) 890-7262</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              </div>
+              <div class="info-text">
+                <h5>Studio Hours</h5>
+                <p>
+                  <strong>Mon – Fri:</strong> 06:30 AM – 08:30 PM<br>
+                  <strong>Sat – Sun:</strong> 07:30 AM – 07:00 PM
+                </p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="YouTube">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="Spotify">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 11.5c2.5-1 6-1 8.5 0"></path><path d="M9 14.5c2-.7 4.5-.7 6.5 0"></path><path d="M7 8.5c3.5-1.5 8.5-1.5 12 0"></path></svg>
+              </a>
+            </div>
+
+            <div style="margin-top: 28px;">
+              <button type="button" class="btn btn-accent btn-sm open-booking-modal" style="width: 100%;">
+                Book a Class Now
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Stylized Map Section -->
+        <div class="map-container fade-up">
+          <iframe 
+            title="Prāna Sanctuary Location Map"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100939.98555098464!2d-122.50764017997787!3d37.75781500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80859a6d00690021%3A0x4a501367f076adff!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1650000000000!5m2!1sen!2sus" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ARRIVAL & PARKING GUIDANCE
+         ========================================================================== -->
+    <section class="section bg-alt" aria-label="Visiting Details">
+      <div class="container">
+        <div class="section-header text-center fade-up">
+          <span class="section-subtitle">Sanctuary Logistics</span>
+          <h2 class="section-title">Arrival & Parking</h2>
+          <p class="section-description">
+            Helpful guidance to ensure your journey to our sanctuary is relaxed and effortless.
+          </p>
+        </div>
+
+        <div class="pillars-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+          <div class="pillar-card fade-up delay-1">
+            <div class="pillar-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <h3>Complimentary Valet & Parking</h3>
+            <p>
+              Dedicated on-site parking is available in our cedar grove lot with 4 EV charging stations and complimentary valet during peak morning flows.
+            </p>
+          </div>
+
+          <div class="pillar-card fade-up delay-2">
+            <div class="pillar-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Cedar Lockers & Showers</h3>
+            <p>
+              Full wellness amenities including organic eucalyptus rain showers, secure keypad cedar lockers, hair care by botanical brands, and plush organic cotton towels.
+            </p>
+          </div>
+
+          <div class="pillar-card fade-up delay-3">
+            <div class="pillar-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+            </div>
+            <h3>Tea Lounge & Library</h3>
+            <p>
+              Arrive early or linger after practice in our quiet solarium with curated texts on Vedic philosophy, somatic movement, and seasonal herbal infusions.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" style="color: #FFFFFF;">
+          <div class="brand-icon" style="color: var(--color-accent);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
+              <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          PRĀNA
+        </a>
+        <p>
+          A quiet space for mindful movement, traditional pranayama, and holistic rest. Built with intention in harmony with nature.
+        </p>
+        <div class="social-links" style="margin-top: 0; padding-top: 0; border-top: none;">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Spotify">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 11.5c2.5-1 6-1 8.5 0"></path><path d="M9 14.5c2-.7 4.5-.7 6.5 0"></path><path d="M7 8.5c3.5-1.5 8.5-1.5 12 0"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sanctuary</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Philosophy & Story</a>
+          <a href="about.html#instructors">Master Teachers</a>
+          <a href="classes.html">Yoga Classes & Schedule</a>
+          <a href="events.html">Workshops & Retreats</a>
+          <a href="contact.html">Studio Location & Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visiting Hours</h4>
+        <p style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 16px;">
+          <strong>Monday – Friday:</strong><br>06:30 AM – 08:30 PM<br>
+          <strong>Saturday – Sunday:</strong><br>07:30 AM – 07:00 PM
+        </p>
+        <p style="font-size: 0.9rem; color: var(--color-accent);">
+          142 Lotus Pavilion Way, Cedar Ridge
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mindful Journal</h4>
+        <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;">
+          Receive seasonal yogic reflections, breathwork guides, and retreat announcements.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Your email address..." required aria-label="Email address for newsletter">
+          <button type="submit" class="btn btn-accent btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright & Legal Policy Links -->
+    <div class="container footer-bottom">
+      <p>© 2026 Prāna Sanctuary & Wellness. Dedicated to conscious living and mindful movement.</p>
+      <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <a href="privacy-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Privacy Policy</a>
+        <a href="cookie-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Cookie Policy</a>
+        <a href="terms-conditions.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Terms & Etiquette</a>
+        <a href="disclaimer.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Disclaimer</a>
+        <a href="sitemap.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       HERO COOKIE & PRIVACY POPUP
+       ========================================================================== -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie & Privacy Preferences">
+    <div class="cookie-text">
+      <strong>Respecting Your Privacy &amp; Natural Experience:</strong> We use essential and privacy-friendly cookies to enhance your browsing experience and remember program preferences. We do not sell your data or deploy intrusive commercial trackers.
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn-accept" id="cookieAcceptBtn">Accept All</button>
+      <button type="button" class="cookie-btn-secondary" id="cookieEssentialBtn">Essential Only</button>
+      <a href="cookie-policy.html" class="cookie-btn-secondary" style="display: inline-flex; align-items: center; justify-content: center;">Cookie Policy</a>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModalBackdrop" aria-modal="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="booking-modal">
+      <button type="button" class="modal-close-btn" aria-label="Close booking modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="section-subtitle">Reserve Your Spot</span>
+        <h3 id="modalTitle">Book Your Mat at Prāna</h3>
+        <p>Select your class or retreat. We provide organic mats, organic linen bolsters, and herbal tea.</p>
+      </div>
+
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="bookingService" class="form-label">Select Practice or Event</label>
+          <select id="bookingService" class="form-control" required>
+            <option value="Vinyasa Solar Flow">Vinyasa Solar Flow (75 min)</option>
+            <option value="Hatha Alignment & Asana">Hatha Alignment & Asana (75 min)</option>
+            <option value="Yin & Restorative Stillness">Yin & Restorative Stillness (60 min)</option>
+            <option value="Prānāyāma & Sound Bath">Prānāyāma & Sound Bath (60 min)</option>
+            <option value="Beginner Gentle Yoga">Beginner Gentle Yoga (60 min)</option>
+            <option value="Sunrise Kundalini & Breath">Sunrise Kundalini & Breath (60 min)</option>
+            <option value="Full Moon Sound & Cacao Ceremony">Full Moon Sound & Cacao Ceremony (Workshop)</option>
+            <option value="Autumn Forest & Silence Retreat">Autumn Forest & Silence Retreat (Retreat)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingName" class="form-label">Full Name</label>
+            <input type="text" id="bookingName" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+          </div>
+          <div class="form-group">
+            <label for="bookingEmail" class="form-label">Email Address</label>
+            <input type="email" id="bookingEmail" class="form-control" placeholder="sarah@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingPhone" class="form-label">Phone Number</label>
+            <input type="tel" id="bookingPhone" class="form-control" placeholder="+1 (555) 000-0000">
+          </div>
+          <div class="form-group">
+            <label for="bookingDate" class="form-label">Preferred Date</label>
+            <input type="date" id="bookingDate" class="form-control" value="2026-08-25">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 10px;">
+          Confirm Reservation
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

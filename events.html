@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshops & Retreats | Prāna Sanctuary</title>
+  <meta name="description" content="Immerse yourself in transformational yoga workshops, weekend forest retreats, full moon cacao ceremonies, and sound healing journeys at Prāna Sanctuary.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       STICKY NAVIGATION BAR
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container-wide nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Prāna Sanctuary Home">
+        <div class="brand-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
+            <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <div>
+          PRĀNA
+          <span class="tag">Sanctuary & Living</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="classes.html" class="nav-link">Yoga Classes</a>
+        <a href="events.html" class="nav-link active">Events</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-cta-wrapper">
+        <button type="button" class="btn btn-primary btn-sm open-booking-modal">
+          <span>Book a Class</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="M12 5l7 7-7 7"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-drawer" aria-label="Mobile Navigation Drawer">
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="classes.html">Yoga Classes</a>
+      <a href="events.html" class="active">Upcoming Events</a>
+      <a href="contact.html">Contact & Studio</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn btn-primary btn-lg open-booking-modal" style="width: 100%; margin-bottom: 20px;">
+        Book a Class
+      </button>
+      <p style="font-size: 0.85rem; color: var(--color-text-light); text-align: center;">
+        Mon - Sun: 6:30 AM – 8:30 PM<br>
+        hello@pranasanctuary.com
+      </p>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       PAGE HERO
+       ========================================================================== -->
+  <main>
+    <section class="page-hero" aria-label="Events Page Hero">
+      <div class="container page-hero-content fade-up">
+        <span class="section-subtitle">Sacred Gatherings</span>
+        <h1 class="page-hero-title">Workshops, Ceremonies & Retreats</h1>
+        <p class="page-hero-description">
+          Step outside the routine. Immersive experiences created for deep inquiry, somatic unwinding, and collective connection in nature.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EVENTS DIRECTORY & FILTERS
+         ========================================================================== -->
+    <section class="section bg-surface" aria-label="Upcoming Events Directory">
+      <div class="container">
+        
+        <!-- Filter Tabs -->
+        <div class="filter-container fade-up" role="tablist" aria-label="Filter events">
+          <button type="button" class="filter-btn event-filter-btn active" data-filter="all">All Gatherings</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="workshop">Specialist Workshops</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="retreat">Weekend Retreats</button>
+          <button type="button" class="filter-btn event-filter-btn" data-filter="sound">Sound & Ceremony</button>
+        </div>
+
+        <!-- Events Grid -->
+        <div class="events-grid">
+          
+          <!-- Event 1: Ceremony -->
+          <article class="event-card fade-up delay-1" data-category="sound">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&w=800&q=80" alt="Ceremonial singing bowls and acoustic sound healing ceremony" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Oct</span>
+                <span class="day">18</span>
+              </div>
+              <span class="event-type-badge">Ceremony</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Full Moon Sound & Cacao Ceremony</h3>
+              <p class="description">
+                An intentional gathering aligned with the lunar apex. Features warm ceremonial heirloom cacao, heart-opening pranayama, and an extended alchemy crystal sound bath.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>06:30 – 09:00 PM</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Sanctuary Loft</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Maya Sterling</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>All Levels</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">6 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="Full Moon Sound & Cacao Ceremony">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 2: Retreat -->
+          <article class="event-card fade-up delay-2" data-category="retreat">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80" alt="Autumn Forest and Silence Retreat" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Nov</span>
+                <span class="day">08</span>
+              </div>
+              <span class="event-type-badge">Weekend Retreat</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Autumn Forest & Silence Immersion</h3>
+              <p class="description">
+                A 3-day quiet residency nestled in the coastal pine valley. Includes mindful Shinrin-yoku (forest bathing), silent tea ceremonies, organic nourishing meals, and restorative Yin.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>3 Days • Nov 08-10</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Pine Valley Pavilion</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Elena & Devendra</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>All Inclusive</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">4 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="Autumn Forest & Silence Retreat">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 3: Workshop -->
+          <article class="event-card fade-up delay-3" data-category="workshop">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=800&q=80" alt="Yoga practitioner holding inversion and balance posture on mat" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Nov</span>
+                <span class="day">22</span>
+              </div>
+              <span class="event-type-badge">Masterclass</span>
+            </div>
+            <div class="event-card-body">
+              <h3>The Biomechanics of Inversions</h3>
+              <p class="description">
+                A 3-hour deep dive into shoulder girdle stability, core pressurization, and fearless balance. Demystify Handstand, Forearm Balance, and Headstand with safe wall drills.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>01:00 – 04:00 PM</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Main Cedar Studio</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Elena Vance</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Intermediate</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">8 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="The Biomechanics of Inversions">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 4: Immersion -->
+          <article class="event-card fade-up delay-1" data-category="workshop sound">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=80" alt="Vagus Nerve Regulation and Breath" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Dec</span>
+                <span class="day">06</span>
+              </div>
+              <span class="event-type-badge">Immersion</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Vagus Nerve Regulation & Breath</h3>
+              <p class="description">
+                Explore the science of polyvagal theory through yogic breathwork, humming resonance, and restorative postures to cultivate emotional regulation and nervous resilience.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>10:00 AM – 01:00 PM</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Sanctuary Loft</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Devendra Rao</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>All Levels</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">10 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="Vagus Nerve Regulation & Breath">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 5: Solstice Retreat -->
+          <article class="event-card fade-up delay-2" data-category="retreat">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Winter Solstice Coastal Renewal Retreat" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Dec</span>
+                <span class="day">20</span>
+              </div>
+              <span class="event-type-badge">Solstice Retreat</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Winter Solstice Coastal Renewal</h3>
+              <p class="description">
+                Honor the shortest day of the year with 4 days of candlelit sadhana, oceanfront cliff walks, deep thermal baths, and introspective journaling rituals.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>4 Days • Dec 20-23</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Point Reyes Sanctuary</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Full Teaching Faculty</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>Lodging & Meals</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">2 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="Winter Solstice Coastal Renewal">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Event 6: New Year Sadhana -->
+          <article class="event-card fade-up delay-3" data-category="workshop sound">
+            <div class="event-card-media">
+              <img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=800&q=80" alt="Sunrise Equinox Sadhana & Kundalini Kriya" loading="lazy">
+              <div class="event-date-badge">
+                <span class="month">Jan</span>
+                <span class="day">15</span>
+              </div>
+              <span class="event-type-badge">New Year Sadhana</span>
+            </div>
+            <div class="event-card-body">
+              <h3>Sunrise Equinox Sadhana & Kriya</h3>
+              <p class="description">
+                A 3-hour dawn awakening practice combining 108 Sun Salutations, revitalizing pranayama kriyas, and a 45-minute harmonic crystal gong bath.
+              </p>
+              <div class="event-details-grid">
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <span>06:30 – 09:30 AM</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <span>Main Cedar Studio</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <span>Devendra & Sophie</span>
+                </div>
+                <div class="event-detail-item">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                  <span>All Levels</span>
+                </div>
+              </div>
+              <div class="event-card-footer">
+                <span class="event-spots">7 Spots Left</span>
+                <button type="button" class="btn btn-primary btn-sm" data-book-event="Sunrise Equinox Sadhana & Kriya">
+                  Register Now
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         RETREAT CULTURE / TESTIMONIAL
+         ========================================================================== -->
+    <section class="section bg-alt" aria-label="Retreat Reflections">
+      <div class="container story-grid">
+        <div class="story-visual fade-up">
+          <div class="story-img-main">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1000&q=80" alt="Retreat group practicing in open air nature pavilion" loading="lazy">
+          </div>
+        </div>
+
+        <div class="story-content fade-up delay-2">
+          <span class="section-subtitle">Retreat Philosophy</span>
+          <h2>The Alchemy of Time in Nature</h2>
+          <p>
+            When we step away from our digital notifications and immerse ourselves in natural light cycles, the nervous system undergoes a profound reset.
+          </p>
+          <p>
+            Our retreats are carefully curated with generous downtime, farm-to-table organic meals prepared by conscious culinary artists, and gentle, unhurried instruction. We keep our retreat cohorts intentionally small to foster genuine connection.
+          </p>
+          <div style="margin-top: 28px;">
+            <button type="button" class="btn btn-primary open-booking-modal" data-book-event="Autumn Forest & Silence Retreat">
+              Inquire About Private Retreats
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CALL TO ACTION
+         ========================================================================== -->
+    <section class="section bg-surface" style="padding-top: 50px; padding-bottom: 90px;">
+      <div class="container">
+        <div class="cta-sanctuary fade-up">
+          <div class="cta-content">
+            <span class="section-subtitle" style="color: var(--color-accent); margin-bottom: 14px;">Reserve Your Experience</span>
+            <h2>Deepen Your Practice With Us</h2>
+            <p>
+              Spaces for our workshops and retreats are strictly capped to ensure safety, intimacy, and depth. Reserve early to guarantee your mat.
+            </p>
+            <div class="cta-buttons">
+              <button type="button" class="btn btn-accent btn-lg open-booking-modal">
+                Register for an Event
+              </button>
+              <a href="classes.html" class="btn btn-white-outline btn-lg">
+                View Weekly Classes
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo" style="color: #FFFFFF;">
+          <div class="brand-icon" style="color: var(--color-accent);">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a10 10 0 0 0-10 10c0 4.4 2.9 8.2 7 9.5.5.1.7-.2.7-.5v-1.8"/>
+              <path d="M12 22a10 10 0 0 0 10-10c0-4.4-2.9-8.2-7-9.5-.5-.1-.7.2-.7.5v1.8"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          PRĀNA
+        </a>
+        <p>
+          A quiet space for mindful movement, traditional pranayama, and holistic rest. Built with intention in harmony with nature.
+        </p>
+        <div class="social-links" style="margin-top: 0; padding-top: 0; border-top: none;">
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Spotify">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 11.5c2.5-1 6-1 8.5 0"></path><path d="M9 14.5c2-.7 4.5-.7 6.5 0"></path><path d="M7 8.5c3.5-1.5 8.5-1.5 12 0"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sanctuary</h4>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">Our Philosophy & Story</a>
+          <a href="about.html#instructors">Master Teachers</a>
+          <a href="classes.html">Yoga Classes & Schedule</a>
+          <a href="events.html">Workshops & Retreats</a>
+          <a href="contact.html">Studio Location & Contact</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visiting Hours</h4>
+        <p style="font-size: 0.9rem; line-height: 1.8; margin-bottom: 16px;">
+          <strong>Monday – Friday:</strong><br>06:30 AM – 08:30 PM<br>
+          <strong>Saturday – Sunday:</strong><br>07:30 AM – 07:00 PM
+        </p>
+        <p style="font-size: 0.9rem; color: var(--color-accent);">
+          142 Lotus Pavilion Way, Cedar Ridge
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Mindful Journal</h4>
+        <p style="font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;">
+          Receive seasonal yogic reflections, breathwork guides, and retreat announcements.
+        </p>
+        <form class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="Your email address..." required aria-label="Email address for newsletter">
+          <button type="submit" class="btn btn-accent btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright & Legal Policy Links -->
+    <div class="container footer-bottom">
+      <p>© 2026 Prāna Sanctuary & Wellness. Dedicated to conscious living and mindful movement.</p>
+      <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+        <a href="privacy-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Privacy Policy</a>
+        <a href="cookie-policy.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Cookie Policy</a>
+        <a href="terms-conditions.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Terms & Etiquette</a>
+        <a href="disclaimer.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Disclaimer</a>
+        <a href="sitemap.html" style="color: var(--color-text-muted-dark); text-decoration: underline;">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       HERO COOKIE & PRIVACY POPUP
+       ========================================================================== -->
+  <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie & Privacy Preferences">
+    <div class="cookie-text">
+      <strong>Respecting Your Privacy &amp; Natural Experience:</strong> We use essential and privacy-friendly cookies to enhance your browsing experience and remember program preferences. We do not sell your data or deploy intrusive commercial trackers.
+    </div>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-btn-accept" id="cookieAcceptBtn">Accept All</button>
+      <button type="button" class="cookie-btn-secondary" id="cookieEssentialBtn">Essential Only</button>
+      <a href="cookie-policy.html" class="cookie-btn-secondary" style="display: inline-flex; align-items: center; justify-content: center;">Cookie Policy</a>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModalBackdrop" aria-modal="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="booking-modal">
+      <button type="button" class="modal-close-btn" aria-label="Close booking modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="section-subtitle">Reserve Your Spot</span>
+        <h3 id="modalTitle">Book Your Mat at Prāna</h3>
+        <p>Select your class or retreat. We provide organic mats, organic linen bolsters, and herbal tea.</p>
+      </div>
+
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="bookingService" class="form-label">Select Practice or Event</label>
+          <select id="bookingService" class="form-control" required>
+            <option value="Full Moon Sound & Cacao Ceremony">Full Moon Sound & Cacao Ceremony (Oct 18)</option>
+            <option value="Autumn Forest & Silence Retreat">Autumn Forest & Silence Retreat (Nov 08-10)</option>
+            <option value="The Biomechanics of Inversions">The Biomechanics of Inversions (Nov 22)</option>
+            <option value="Vagus Nerve Regulation & Breath">Vagus Nerve Regulation & Breath (Dec 06)</option>
+            <option value="Winter Solstice Coastal Renewal">Winter Solstice Coastal Renewal (Dec 20-23)</option>
+            <option value="Vinyasa Solar Flow">Vinyasa Solar Flow (Weekly)</option>
+            <option value="Yin & Restorative Stillness">Yin & Restorative Stillness (Weekly)</option>
+            <option value="Prānāyāma & Sound Bath">Prānāyāma & Sound Bath (Weekly)</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingName" class="form-label">Full Name</label>
+            <input type="text" id="bookingName" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+          </div>
+          <div class="form-group">
+            <label for="bookingEmail" class="form-label">Email Address</label>
+            <input type="email" id="bookingEmail" class="form-control" placeholder="sarah@example.com" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingPhone" class="form-label">Phone Number</label>
+            <input type="tel" id="bookingPhone" class="form-control" placeholder="+1 (555) 000-0000">
+          </div>
+          <div class="form-group">
+            <label for="bookingDate" class="form-label">Preferred Date</label>
+            <input type="date" id="bookingDate" class="form-control" value="2026-10-18">
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 10px;">
+          Confirm Event Registration
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
